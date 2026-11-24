@@ -1,0 +1,33 @@
+DRAFT. Not reviewed by counsel.
+
+Kyoka Sale License v1 (Moriusa)
+
+1. You may make and sell fan works of Moriusa under this license.
+2. Membership is necessary. You must hold a Kyoka membership token.
+3. Each work needs the approval of the IP owner before sale.
+   The approval is a signature of the IP owner (or of an approver the IP owner names) on that work.
+4. You may sell human-made works only. You must not sell AI-generated works.
+5. You may sell digital goods only.
+6. At each sale, the market contract splits the price in the same transaction:
+   20% to the IP owner, 10% to the platform, and 70% to the creator.
+   These are the default values. The values in the market contract govern.
+7. You must credit the IP owner.
+8. The IP owner can revoke this license. After revocation, all works of the creator stop selling.
+9. This license is not transferable. It lasts 365 days.
+
+ドラフト。弁護士による確認は行っていません。
+
+Kyoka 販売ライセンス v1 (Moriusa)
+
+1. このライセンスにより、Moriusa の二次創作を作り、販売することができます。
+2. メンバーシップが必要です。Kyoka のメンバーシップトークンを保有している必要があります。
+3. 販売する前に、作品ごとに IP オーナーの承認が必要です。
+   承認とは、その作品に対する IP オーナー(または IP オーナーが指定した承認者)の署名です。
+4. 販売できるのは人間が作った作品のみです。AI が生成した作品は販売できません。
+5. 販売できるのはデジタル商品のみです。
+6. 販売のたびに、マーケットコントラクトが同じトランザクション内で代金を分配します。
+   IP オーナー 20%、プラットフォーム 10%、クリエイター 70%。
+   これは初期値です。マーケットコントラクトの値が優先します。
+7. IP オーナーのクレジットを表示する必要があります。
+8. IP オーナーはこのライセンスを取り消すことができます。取り消し後は、そのクリエイターの全作品の販売が止まります。
+9. このライセンスは譲渡できません。有効期間は 365 日です。

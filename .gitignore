@@ -1,1 +1,15 @@
 .DS_Store
+contracts/lib/
+contracts/out/
+contracts/cache/
+contracts/broadcast/
+app/node_modules/
+app/data/
+.env
+
+# Local chain output of the deploy script
+contracts/deployments/31337.json
+
+# Built UI bundle
+app/public/app.js
+app/public/app.js.map
