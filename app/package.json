@@ -1,0 +1,20 @@
+{
+  "name": "kyoka-app",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "start": "node server.mjs",
+    "build": "esbuild web/main.jsx --bundle --format=esm --jsx=automatic --jsx-import-source=preact --sourcemap --outfile=public/app.js",
+    "e2e": "node e2e.mjs",
+    "test:browser": "node test/browser.mjs"
+  },
+  "dependencies": {
+    "preact": "^10.24.0",
+    "sharp": "^0.34.0",
+    "viem": "^2.21.0"
+  },
+  "devDependencies": {
+    "esbuild": "^0.25.0",
+    "puppeteer-core": "^25.18.1"
+  }
+}
